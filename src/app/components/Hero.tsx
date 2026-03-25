@@ -163,7 +163,7 @@ export default function Hero() {
           >
             <motion.div whileHover={{ scale: 1.05, y: -2 }} whileTap={{ scale: 0.95 }}>
               <a
-                href="/resume.pdf"
+                href="/web dev resume.pdf"
                 download
                 className="inline-flex items-center justify-center w-full md:w-auto px-6 py-3 rounded-lg font-semibold transition-all duration-200
                bg-white text-gray-800 hover:bg-gray-50
@@ -205,53 +205,6 @@ export default function Hero() {
             </motion.div>
           </motion.div>
 
-          {/* Tech Stack - Fresher Version */}
-          <motion.div
-            className="mt-12 pt-8 border-t border-gray-200 dark:border-gray-800"
-            {...fadeInUp}
-            transition={{ delay: 1 }}
-          >
-            <h3 className="text-sm font-semibold text-gray-500 dark:text-gray-400 mb-4 uppercase tracking-wider">
-              Currently Working With
-            </h3>
-            <div className="flex flex-wrap justify-center gap-3">
-              {[
-                { name: 'Excel', level: 'Advanced' },
-                { name: 'SQL', level: 'Intermediate' },
-                { name: 'Python', level: 'Intermediate' },
-                { name: 'Pandas', level: 'Learning' },
-                { name: 'Power BI', level: 'Beginner' },
-                { name: 'Tableau', level: 'Learning' },
-                { name: 'Git', level: 'Intermediate' }
-              ].map((tech, index) => (
-                <span
-                  key={tech.name}
-                  className="px-4 py-2 bg-gradient-to-r from-gray-50 to-gray-100 dark:from-gray-800 dark:to-gray-900 rounded-full text-sm font-medium text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700"
-                >
-                  {tech.name}
-                  <span className="ml-2 text-xs px-1.5 py-0.5 rounded-full bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-300">
-                    {tech.level}
-                  </span>
-                </span>
-              ))}
-            </div>
-            
-            {/* Learning Progress */}
-            <motion.div
-              className="mt-6 p-4 bg-gradient-to-r from-blue-50 to-green-50 dark:from-blue-900/20 dark:to-green-900/20 rounded-lg border border-blue-100 dark:border-blue-800/30"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 1.2 }}
-            >
-              <div className="flex items-center justify-center gap-2 mb-2">
-                <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
-                <span className="text-sm font-medium text-gray-700 dark:text-gray-300">Continuously expanding my skillset</span>
-              </div>
-              <div className="text-xs text-gray-600 dark:text-gray-400">
-                Currently focused on mastering data visualization and advanced SQL techniques
-              </div>
-            </motion.div>
-          </motion.div>
         </div>
       </div>
     </section>
