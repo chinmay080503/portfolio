@@ -1,6 +1,6 @@
 'use client'
 
-import { FaChartLine, FaDatabase, FaChartBar, FaPython, FaTable, FaTools, FaGraduationCap, FaRocket } from 'react-icons/fa'
+import { FaChartLine, FaDatabase, FaChartBar, FaPython, FaGraduationCap, FaRocket } from 'react-icons/fa'
 import { motion } from 'framer-motion'
 import { 
   fadeInUp, 
@@ -28,7 +28,7 @@ export default function About() {
       >
         <p className="text-lg text-secondary max-w-3xl mx-auto text-center">
           A passionate and analytical fresher excited about transforming raw data into meaningful insights. 
-          With a solid foundation in data analysis tools and a keen eye for detail, I'm eager to apply my skills 
+          With a solid foundation in data analysis tools and a keen eye for detail, I&apos;m eager to apply my skills 
           to real-world problems and contribute to data-driven decision making.
         </p>
       </motion.section>
@@ -77,6 +77,7 @@ export default function About() {
           initial="initial"
           animate="animate"
         >
+          {/* Database & SQL */}
           <motion.div 
             className="bg-white dark:bg-dark/50 p-6 rounded-lg shadow-md border border-gray-100 dark:border-gray-800"
             variants={fadeInUp}
@@ -110,6 +111,7 @@ export default function About() {
             </ul>
           </motion.div>
           
+          {/* Python for Data */}
           <motion.div 
             className="bg-white dark:bg-dark/50 p-6 rounded-lg shadow-md border border-gray-100 dark:border-gray-800"
             variants={fadeInUp}
@@ -143,6 +145,7 @@ export default function About() {
             </ul>
           </motion.div>
           
+          {/* Data Visualization */}
           <motion.div 
             className="bg-white dark:bg-dark/50 p-6 rounded-lg shadow-md border border-gray-100 dark:border-gray-800"
             variants={fadeInUp}
@@ -176,6 +179,7 @@ export default function About() {
             </ul>
           </motion.div>
 
+          {/* Analysis Fundamentals */}
           <motion.div 
             className="bg-white dark:bg-dark/50 p-6 rounded-lg shadow-md border border-gray-100 dark:border-gray-800"
             variants={fadeInUp}
@@ -229,6 +233,7 @@ export default function About() {
           initial="initial"
           animate="animate"
         >
+          {/* MCA */}
           <motion.div 
             className="bg-white dark:bg-dark/50 p-6 rounded-lg shadow-md mb-6 border border-gray-100 dark:border-gray-800"
             variants={fadeInUp}
@@ -261,6 +266,7 @@ export default function About() {
             </div>
           </motion.div>
 
+          {/* BCA */}
           <motion.div 
             className="bg-white dark:bg-dark/50 p-6 rounded-lg shadow-md mb-6 border border-gray-100 dark:border-gray-800"
             variants={fadeInUp}
@@ -296,7 +302,6 @@ export default function About() {
             </div>
           </motion.div>
 
-          
         </motion.div>
       </motion.section>
     </div>
